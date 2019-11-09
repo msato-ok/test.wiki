@@ -1,0 +1,9 @@
+[plantuml]
+--
+class Animal {
+  run()
+}
+
+class Cat extends Animal {
+}
+--
